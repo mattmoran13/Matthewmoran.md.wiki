@@ -1,0 +1,2 @@
+Welcome to the Matthewmoran.md wiki!
+When going through github, it looked a bit tricky at first because I am just used to using python, and navigating around was confusing. But i think it is a really cool way of connecting programs from python to github.
